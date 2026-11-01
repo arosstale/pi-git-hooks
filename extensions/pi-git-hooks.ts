@@ -7,7 +7,7 @@
  * /hooks run <type>        → manually run a hook
  * /hooks templates         → show available templates
  */
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { Type } from "@sinclair/typebox";
 import { existsSync, readFileSync, writeFileSync, readdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
@@ -167,7 +167,7 @@ export default function (pi: ExtensionAPI) {
     parameters: Type.Object({
       template: Type.String({ description: "Template name" }),
     }),
-    execute: async (p) => {
+    execute: async (_toolCallId, p) => {
       const tmpl = TEMPLATES[p.template];
       if (!tmpl) return "Unknown template: " + p.template + ". Available: " + Object.keys(TEMPLATES).join(", ");
       const gitDir = findGitDir();

@@ -2,9 +2,48 @@
   "name": "@artale/pi-git-hooks",
   "version": "1.0.0",
   "description": "Git hook manager. Install pre-commit, commit-msg, pre-push hooks from templates.",
-  "keywords": ["pi-package", "pi-extension", "git", "hooks", "pre-commit"],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "git",
+    "hooks",
+    "pre-commit"
+  ],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/artale93/pi-git-hooks.git" },
-  "extensions": ["extensions/pi-git-hooks.ts"]
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/artale93/gh-repo.git",
+    "directory": "packages/pi-git-hooks"
+  },
+  "extensions": [
+    "extensions/pi-git-hooks.ts"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/pi-git-hooks.ts"
+    ]
+  },
+  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-git-hooks",
+  "bugs": {
+    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0"
+  },
+  "files": [
+    "README.md",
+    "extensions/**/*",
+    "src/**/*",
+    "policy/**/*"
+  ],
+  "scripts": {
+    "test": "pi -ne --no-tools -e \"extensions/pi-git-hooks.ts\" -p \"reply with one word: loaded\""
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  }
 }
