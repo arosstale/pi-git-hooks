@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-git-hooks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Git hook manager. Install pre-commit, commit-msg, pre-push hooks from templates.",
   "keywords": [
     "pi-package",
@@ -13,8 +13,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-git-hooks"
+    "url": "git+https://github.com/arosstale/pi-git-hooks.git"
   },
   "extensions": [
     "extensions/pi-git-hooks.ts"
@@ -24,9 +23,9 @@
       "./extensions/pi-git-hooks.ts"
     ]
   },
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-git-hooks",
+  "homepage": "https://github.com/arosstale/pi-git-hooks#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-git-hooks/issues"
   },
   "publishConfig": {
     "access": "public"
